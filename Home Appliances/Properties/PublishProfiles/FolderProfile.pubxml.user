@@ -1,0 +1,320 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Publish\HomeAppliances</_PublishTargetUrl>
+    <History>True|2025-10-18T19:34:51.2603119Z||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="Admin/AdminDashboard.aspx">
+      <publishTime>01/01/2025 19:26:53</publishTime>
+    </File>
+    <File Include="Admin/AdminRegistration.aspx">
+      <publishTime>01/01/2025 20:03:15</publishTime>
+    </File>
+    <File Include="bin/BouncyCastle.Cryptography.dll">
+      <publishTime>05/27/2024 12:25:46</publishTime>
+    </File>
+    <File Include="bin/ClosedXML.dll">
+      <publishTime>11/15/2024 05:56:40</publishTime>
+    </File>
+    <File Include="bin/ClosedXML.Parser.dll">
+      <publishTime>01/18/2024 01:21:36</publishTime>
+    </File>
+    <File Include="bin/ClosedXML.pdb">
+      <publishTime>11/15/2024 05:56:40</publishTime>
+    </File>
+    <File Include="bin/DocumentFormat.OpenXml.dll">
+      <publishTime>10/16/2024 00:48:56</publishTime>
+    </File>
+    <File Include="bin/DocumentFormat.OpenXml.Framework.dll">
+      <publishTime>10/16/2024 00:48:56</publishTime>
+    </File>
+    <File Include="bin/ExcelNumberFormat.dll">
+      <publishTime>10/02/2020 14:12:28</publishTime>
+    </File>
+    <File Include="bin/Home Appliances.dll">
+      <publishTime>10/19/2025 01:04:48</publishTime>
+    </File>
+    <File Include="bin/Home Appliances.pdb">
+      <publishTime>10/19/2025 01:04:48</publishTime>
+    </File>
+    <File Include="bin/itextsharp.dll">
+      <publishTime>06/13/2024 17:35:22</publishTime>
+    </File>
+    <File Include="bin/itextsharp.xmlworker.dll">
+      <publishTime>06/13/2024 17:35:24</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Bcl.HashCode.dll">
+      <publishTime>11/17/2020 02:45:16</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>09/05/2018 16:10:50</publishTime>
+    </File>
+    <File Include="bin/RBush.dll">
+      <publishTime>11/14/2024 19:13:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>08/08/2018 12:18:12</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>08/08/2018 12:18:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>08/08/2018 12:09:56</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>12/05/2017 09:36:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>12/05/2017 09:36:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Win32.Primitives.dll">
+      <publishTime>11/05/2016 18:55:32</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>11/05/2016 18:55:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>05/16/2018 03:29:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Console.dll">
+      <publishTime>11/05/2016 18:55:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>11/05/2016 18:55:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>11/05/2016 18:55:56</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>11/05/2016 18:55:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Globalization.Calendars.dll">
+      <publishTime>11/05/2016 18:56:02</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.ZipFile.dll">
+      <publishTime>11/05/2016 18:56:04</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Http.dll">
+      <publishTime>11/05/2016 18:56:30</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Sockets.dll">
+      <publishTime>11/05/2016 18:56:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>05/16/2018 03:29:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Runtime.InteropServices.RuntimeInformation.dll">
+      <publishTime>11/05/2016 18:57:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>11/05/2016 18:57:14</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Encoding.dll">
+      <publishTime>11/05/2016 18:57:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Primitives.dll">
+      <publishTime>11/05/2016 18:57:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>11/05/2016 18:57:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>11/05/2016 18:57:20</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Threading.Tasks.Extensions.dll">
+      <publishTime>11/05/2016 18:57:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.ValueTuple.dll">
+      <publishTime>11/05/2016 18:57:30</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.ReaderWriter.dll">
+      <publishTime>11/05/2016 18:57:36</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XmlDocument.dll">
+      <publishTime>11/05/2016 18:57:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.dll">
+      <publishTime>11/05/2016 18:57:40</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.XDocument.dll">
+      <publishTime>11/05/2016 18:57:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>08/08/2018 12:18:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>08/08/2018 12:09:46</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>08/08/2018 12:18:16</publishTime>
+    </File>
+    <File Include="bin/SixLabors.Fonts.dll">
+      <publishTime>08/11/2023 17:34:56</publishTime>
+    </File>
+    <File Include="bin/System.Buffers.dll">
+      <publishTime>02/19/2020 15:35:18</publishTime>
+    </File>
+    <File Include="bin/System.Memory.dll">
+      <publishTime>02/19/2020 15:35:18</publishTime>
+    </File>
+    <File Include="bin/System.Numerics.Vectors.dll">
+      <publishTime>05/15/2018 18:59:44</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.CompilerServices.Unsafe.dll">
+      <publishTime>11/15/2019 14:07:58</publishTime>
+    </File>
+    <File Include="css/EmailSend.css">
+      <publishTime>12/28/2024 22:20:45</publishTime>
+    </File>
+    <File Include="css/Home.css">
+      <publishTime>12/28/2024 22:36:15</publishTime>
+    </File>
+    <File Include="css/Registrated.css">
+      <publishTime>12/28/2024 22:41:18</publishTime>
+    </File>
+    <File Include="Default.aspx">
+      <publishTime>10/19/2025 00:53:25</publishTime>
+    </File>
+    <File Include="EmailSend.aspx">
+      <publishTime>05/14/2025 14:44:26</publishTime>
+    </File>
+    <File Include="Home.aspx">
+      <publishTime>05/14/2025 15:17:14</publishTime>
+    </File>
+    <File Include="Images/Admin.png">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/arrow.png">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/background.png">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/banner2.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Catalogues.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Coffee Machines.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Cooking &amp; Baking.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Dishwashers.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Food Processors.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Helping Friend.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Kitchen appliances.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/logo.png">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Looking.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/MastercardPaymen.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/menu.png">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Mixer Grinders.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Refrigerators.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/register.png">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/RuPayPayment.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Share your experience.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/UPI.png">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Visapayment_logo.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Images/Washers &amp; Dryers.jpg">
+      <publishTime>12/28/2024 22:33:37</publishTime>
+    </File>
+    <File Include="Login.aspx">
+      <publishTime>10/19/2025 00:47:46</publishTime>
+    </File>
+    <File Include="Registration.aspx">
+      <publishTime>10/19/2025 00:49:13</publishTime>
+    </File>
+    <File Include="User/UserDashboard.aspx">
+      <publishTime>12/28/2024 23:56:38</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>10/19/2025 01:31:56</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

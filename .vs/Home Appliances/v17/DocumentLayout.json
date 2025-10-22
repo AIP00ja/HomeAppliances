@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|c:\\users\\pooja gaud\\source\\repos\\home appliances\\home appliances\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\registration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\registration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\admin\\adminregistration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\admin\\adminregistration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\admin\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\admin\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\registration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\registration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\admin\\adminregistration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\admin\\adminregistration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\emailsend.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\emailsend.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\user\\userdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\user\\userdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\home appliances\\emailsend.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49D9DD-1C0B-4E9F-8CB1-8DEBB7D85997}|Home Appliances\\Home Appliances.csproj|solutionrelative:home appliances\\emailsend.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Web.config",
+              "RelativeDocumentMoniker": "Home Appliances\\Web.config",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Web.config",
+              "RelativeToolTip": "Home Appliances\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-18T19:20:30.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Default.aspx",
+              "RelativeDocumentMoniker": "Home Appliances\\Default.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Default.aspx",
+              "RelativeToolTip": "Home Appliances\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-18T19:22:18.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmailSend.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\EmailSend.aspx.cs",
+              "RelativeDocumentMoniker": "Home Appliances\\EmailSend.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\EmailSend.aspx.cs",
+              "RelativeToolTip": "Home Appliances\\EmailSend.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwDIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T15:00:16.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Registration.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Registration.aspx",
+              "RelativeDocumentMoniker": "Home Appliances\\Registration.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Registration.aspx",
+              "RelativeToolTip": "Home Appliances\\Registration.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-28T18:04:08.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Registration.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Registration.aspx.cs",
+              "RelativeDocumentMoniker": "Home Appliances\\Registration.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Registration.aspx.cs",
+              "RelativeToolTip": "Home Appliances\\Registration.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T17:17:16.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Home.aspx",
+              "RelativeDocumentMoniker": "Home Appliances\\Home.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Home.aspx",
+              "RelativeToolTip": "Home Appliances\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-28T16:47:39.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Home Appliances\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Login.aspx.cs",
+              "RelativeToolTip": "Home Appliances\\Login.aspx.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwEkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T18:18:45.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminRegistration.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Admin\\AdminRegistration.aspx.cs",
+              "RelativeDocumentMoniker": "Home Appliances\\Admin\\AdminRegistration.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Admin\\AdminRegistration.aspx.cs",
+              "RelativeToolTip": "Home Appliances\\Admin\\AdminRegistration.aspx.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAA8wEQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T09:24:35.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Login.aspx",
+              "RelativeDocumentMoniker": "Home Appliances\\Login.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Login.aspx",
+              "RelativeToolTip": "Home Appliances\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-28T18:15:26.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Admin\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "Home Appliances\\Admin\\AdminDashboard.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Admin\\AdminDashboard.aspx",
+              "RelativeToolTip": "Home Appliances\\Admin\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-01T13:56:00.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmailSend.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\EmailSend.aspx",
+              "RelativeDocumentMoniker": "Home Appliances\\EmailSend.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\EmailSend.aspx",
+              "RelativeToolTip": "Home Appliances\\EmailSend.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-01T14:59:11.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Home Appliances\\Admin\\AdminDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "Home Appliances\\Admin\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwE4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T13:57:11.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\User\\UserDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Home Appliances\\User\\UserDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\User\\UserDashboard.aspx.cs",
+              "RelativeToolTip": "Home Appliances\\User\\UserDashboard.aspx.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAAwNIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T18:26:43.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminRegistration.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Admin\\AdminRegistration.aspx",
+              "RelativeDocumentMoniker": "Home Appliances\\Admin\\AdminRegistration.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\Home Appliances\\Home Appliances\\Admin\\AdminRegistration.aspx",
+              "RelativeToolTip": "Home Appliances\\Admin\\AdminRegistration.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-01T14:02:32.747Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
